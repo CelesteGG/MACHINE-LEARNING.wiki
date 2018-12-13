@@ -3,7 +3,6 @@
 There are two parts of my text.
 ### DAILY LOG
 ***
-
+GAPAN
 ### WORK PROGRESS
 
-GAPAN
